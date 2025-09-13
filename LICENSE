@@ -1,0 +1,64 @@
+MIT License
+
+Copyright (c) 2025 Artup AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+VISUAL IDENTITY & BRAND ELEMENTS NOTICE
+
+1. Scope & Ownership
+The "Artup AI" brand name, any present or future visual logos, symbols, composite lockups, screenshot evidence, and distinctive trade dress (collectively "Visual Brand Elements") are proprietary to Artup AI. These are NOT licensed under the MIT terms above.
+
+2. MIT License Boundary
+The MIT License applies ONLY to:
+ - Repository directory and structural organization
+ - Generic documentation expression (functional descriptive text)
+ - Placeholder file wrappers (*.placeholder) prior to real asset insertion
+It does NOT authorize creating derivative visual branding that could cause confusion regarding origin, sponsorship, or endorsement.
+
+3. Placeholder Status
+Current `assets/` files bearing the `.placeholder` suffix assert structure and timing ONLY. They do not assert aesthetic rights until replaced. Once real assets are committed, proprietary protection applies immediately to their visual form.
+
+4. Permitted Nominative Use
+You MAY factually reference the name "Artup AI" when discussing compatibility, reviews, or news—provided you do not imply endorsement, alter spacing, or visually mimic distinctive presentation.
+
+5. Prohibited Without Written Consent
+You MAY NOT:
+ - Use or adapt future actual logos in product branding or marketing
+ - Register confusingly similar marks or domains leveraging brand goodwill
+ - Bundle logo assets into template/theme packs implying reuse rights
+ - Present placeholder framework as granting implicit design usage rights
+
+6. Evidence & Priority Claim
+This repository plus `CHANGELOG.md` and `EVIDENCE.md` document timing of visual identity scaffolding and subsequent asset introduction, supporting future trademark / trade dress claims (priority & continuous use intent).
+
+7. Relationship to Wordmark Repository
+Canonical wordmark, color palette, and typography specifications reside in: https://github.com/artup-ai/artup-ai-wordmark — that repository governs textual brand policy. This one extends into the visual layer.
+
+8. Contact
+For licensing, partnership, or usage requests:
+Email: legal@artup.ai
+Evidence index: See EVIDENCE.md
+
+9. Policy Reference
+Trademark / usage policy details: `TRADEMARK_POLICY.md` (stub here referencing canonical version in wordmark repository).
+
+Established: September 13, 2025
