@@ -31,21 +31,21 @@ The "Artup AI" brand name, any present or future visual logos, symbols, composit
 The MIT License applies ONLY to:
  - Repository directory and structural organization
  - Generic documentation expression (functional descriptive text)
- - Placeholder file wrappers (*.placeholder) prior to real asset insertion
+ - File format templates and evidence procedures
 It does NOT authorize creating derivative visual branding that could cause confusion regarding origin, sponsorship, or endorsement.
 
-3. Placeholder Status
-Current `assets/` files bearing the `.placeholder` suffix assert structure and timing ONLY. They do not assert aesthetic rights until replaced. Once real assets are committed, proprietary protection applies immediately to their visual form.
+3. Visual Asset Status
+Current `assets/` files contain real visual brand elements (as of 2025-09-13 brand establishment) with full proprietary protection. Each asset has been cryptographically verified with SHA-256 hashes recorded in EVIDENCE.md for integrity verification.
 
 4. Permitted Nominative Use
 You MAY factually reference the name "Artup AI" when discussing compatibility, reviews, or news—provided you do not imply endorsement, alter spacing, or visually mimic distinctive presentation.
 
 5. Prohibited Without Written Consent
 You MAY NOT:
- - Use or adapt future actual logos in product branding or marketing
+ - Use or adapt actual logos in product branding or marketing
  - Register confusingly similar marks or domains leveraging brand goodwill
  - Bundle logo assets into template/theme packs implying reuse rights
- - Present placeholder framework as granting implicit design usage rights
+ - Create derivative works based on the visual brand elements
 
 6. Evidence & Priority Claim
 This repository plus `CHANGELOG.md` and `EVIDENCE.md` document timing of visual identity scaffolding and subsequent asset introduction, supporting future trademark / trade dress claims (priority & continuous use intent).

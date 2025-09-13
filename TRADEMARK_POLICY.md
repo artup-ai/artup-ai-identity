@@ -21,11 +21,12 @@ Refer ONLY to the wordmark repo for:
 - Nominative fair use guidance
 - Evidence chain explanation
 
-## When Assets Are Added
-Upon replacing placeholders with real assets:
-1. Update `CHANGELOG.md` with new version (e.g., 1.1.0)
-2. Add asset hashes to `EVIDENCE.md`
-3. (Optional) Reference any new visual constraints here (or defer to an expanded section in wordmark repo if centralizing)
+## Assets Implementation Complete
+Real assets have been deployed (2025-09-13 legal milestone):
+1. ✅ Updated `CHANGELOG.md` with version 1.0.0 documentation
+2. ✅ Added asset hashes to `EVIDENCE.md` with cryptographic verification
+3. ✅ All visual brand elements now under proprietary protection
+4. ✅ Complete evidence chain established for trademark priority claims
 
 ## Contact
 legal@artup.ai

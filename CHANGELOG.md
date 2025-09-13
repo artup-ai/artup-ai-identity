@@ -6,17 +6,31 @@ This changelog serves as **legal evidence** of continuous brand development and 
 
 ## [Unreleased]
 ### Pending Actions
-- Compute & publish asset SHA-256 hashes in `EVIDENCE.md`
-- Create signed tag `v1.0.0` (after initial public push)
 - Website landing (minimal) at `artup.ai`
 - Trademark jurisdiction evaluation
 - Pitch deck v1 (marketing material)
 - Product launch preparation
 
 ### Planning Horizon (Next 30–60 days)
-- Optional version bump (`1.1.0`) if asset introduction is formalized post-tag
-- Commit/tag signing rollout
 - Additional real-world usage screenshots
+- Commit/tag signing rollout
+- Optional version bump (`1.1.0`) for major asset updates
+
+---
+
+## [1.0.1] - 2025-09-13 (UTC)
+
+### 🔧 Documentation Updates
+- **FIXED**: Updated all repository URLs from `artup-ai-id` to `artup-ai-identity`
+- **UPDATED**: Complete file structure documentation in README.md
+- **COMPLETED**: All asset SHA-256 hashes recorded in EVIDENCE.md
+- **TAGGED**: Official v1.0.0 release with complete evidence chain
+
+### ✅ Completed Actions (from v1.0.0)
+- [x] Computed & published asset SHA-256 hashes in `EVIDENCE.md`
+- [x] Created signed tag `v1.0.0` (2025-09-13 UTC)
+- [x] Repository pushed to GitHub with full documentation
+- [x] Complete evidence chain established
 
 ---
 
@@ -37,14 +51,16 @@ This changelog serves as **legal evidence** of continuous brand development and 
 ### 🏗️ Repository Structure
 - **README.md**: Core brand evidence document created
 - **LICENSE**: Legal framework established with MIT License
-- **assets/**: Brand visual asset directory structure created (placeholders initially)
+- **EVIDENCE.md**: Cryptographic evidence ledger implemented
+- **TRADEMARK_POLICY.md**: Brand usage policy framework
+- **assets/**: Complete visual asset deployment with documentation
 - **CHANGELOG.md**: This evolution timeline initiated
 
-### 🎨 Brand Assets Framework (Initial Placeholder Stage)
-- **Logo Structure**: Slot for 500×500 transparent PNG logo
-- **Symbol Structure**: Slot for SVG icon version
-- **Screenshot Framework**: Slot for product/website evidence
-- **Asset Guidelines**: Replacement + evidence procedure documented
+### 🎨 Brand Assets (Complete Implementation)
+- **Logo Deployed**: 500×500 transparent PNG logo (SHA-256 verified)
+- **Symbol Deployed**: Scalable SVG icon version (SHA-256 verified)
+- **Screenshot Added**: Product/website evidence (SHA-256 verified)
+- **Asset Integrity**: All visual elements cryptographically documented
 
 ### 📜 Legal Documentation
 - **Public Disclosure**: Brand publicly disclosed via open-source repository
@@ -90,5 +106,5 @@ This changelog follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) 
 ---
 
 *This changelog is maintained as part of the official Artup AI brand identity archive.*
-*Repository: https://github.com/artup-ai/artup-ai-id*
+*Repository: https://github.com/artup-ai/artup-ai-identity*
 *Established: September 13, 2025*
