@@ -19,7 +19,8 @@ Covers: introduction and integrity of logo (`logo.png`), symbol (`logo-symbol.sv
 |------|-------|
 | Initial commit hash | `794ba6a45de18aa7a56e3593f0d698258eacca27` |
 | Commit timestamp | `2025-09-14 01:28:29 +0800` |
-| Tag `v1.0.0` hash | `<TO_BE_CREATED>` |
+| Evidence commit hash | `34b30f6...` (asset hashes & documentation) |
+| Tag `v1.0.0` hash | `b62d42b3e40d270e5b79c2970464dffc84ad19ea` |
 
 ## 5. Asset Hashes (Recorded 2025-09-14)
 Command executed:
